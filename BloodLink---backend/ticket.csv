@@ -1,0 +1,136 @@
+Sl.no,Hospital Name,Total Required,Req_O_pos,Req_O_neg,Req_A_pos,Req_A_neg,Req_B_pos,Req_B_neg,Req_AB_pos,Req_AB_neg
+157,Chord Road Hospital Pvt Ltd,139,65,0,43,11,0,0,20,0
+158,Pristline Hospital,186,65,0,43,0,58,0,20,0
+159,Manipal Northside Hospital,137,47,0,32,0,42,0,16,0
+160,Mallya Audikesh Diagnostics Center,137,47,0,32,0,42,0,16,0
+161,Mallige Medical Centre,170,47,11,32,11,42,11,16,0
+162,Government Maternity Hospital,88,28,0,21,0,26,0,13,0
+163,Soujanya Clinic,71,13,0,12,11,13,11,11,0
+164,Hospital,188,65,11,43,0,58,0,0,11
+165,Suprabha Hospital,121,0,0,43,0,58,0,20,0
+166,Sangolli Nursing Home,88,28,0,21,0,26,0,13,0
+167,Diacon Hospital,132,0,0,43,11,58,0,20,0
+168,Namratha Hospital,219,65,0,43,11,58,11,20,11
+170,Fortis Hospital,230,65,11,43,11,58,11,20,11
+171,Citi Hospital,166,65,0,43,0,58,0,0,0
+172,"Vasan Eye Care Hospital, Rajaji Nagar",90,0,0,32,0,42,0,16,0
+173,Ananya Hospital,230,65,11,43,11,58,11,20,11
+174,Baptist,170,47,0,32,11,42,11,16,11
+175,Shivakrupa Hospital,128,65,0,43,0,0,0,20,0
+176,"Sri Maruthi hospital, Sheshadripuram",148,47,0,32,0,42,0,16,11
+177,"Gayathri Hospital, Bengaluru Urban",165,0,11,43,11,58,11,20,11
+178,Cloud Nine Hospital,219,65,11,43,11,58,11,20,0
+179,"Nayak Hospital, Gayathri Nagar",63,0,0,43,0,0,0,20,0
+180,Shanbhag Hospital,208,65,11,43,0,58,11,20,0
+181,Trupti Nursing Home,91,0,11,21,11,26,11,0,11
+182,Krupa Medical center,186,65,0,43,0,58,0,20,0
+183,Penta Care Ayurvedic Hospital,170,47,11,32,11,42,11,16,0
+184,Shreya Poly Clinic,121,28,11,21,11,26,11,13,0
+185,Pragathi Ayurvedic Center,181,47,11,32,11,42,11,16,11
+186,Leela Hospital and Diagnostic Center,219,65,11,43,11,58,11,20,0
+187,Dr. Rajkumar Blood Bank,137,47,0,32,0,42,0,16,0
+188,"Shifa Hospital, Bengaluru Urban",219,65,11,43,11,58,0,20,11
+189,Hospital,230,65,11,43,11,58,11,20,11
+190,Dr Raos Maternity Hospital,132,28,11,21,11,26,11,13,11
+191,Shiva Kumaraswamy Building,219,65,11,43,0,58,11,20,11
+192,Dr Solankis Eye Hospital,49,13,0,12,0,13,0,11,0
+193,Sri Sanjeevini Cold Laser Therapy,93,13,11,12,11,13,11,11,11
+194,St. Martha's Heart Centre,106,47,11,32,0,0,0,16,0
+195,Desai Nursing Home,62,28,0,21,0,0,0,13,0
+196,Fortis Hospital,69,0,0,0,0,42,0,16,11
+197,Ayushman Ayurvedic therapy centre,25,0,0,12,0,13,0,0,0
+198,Pristine Hospital,197,65,0,43,11,58,0,20,0
+199,Arogya Kendra,159,47,11,32,11,42,0,16,0
+200,The Family Doctor Malleswaram,121,28,11,21,11,26,0,13,11
+201,V Care Medical Systems P Ltd,149,47,11,0,11,42,11,16,11
+202,Saikrupa Hospital For Women's and Surgical Centre,208,65,11,43,0,58,11,20,0
+203,Cutis Academy of Cutaneous Sciences,181,47,11,32,11,42,11,16,11
+204,Vijayanagar Global Hospital,230,65,11,43,11,58,11,20,11
+205,The Homoeo World,159,47,11,32,11,42,0,16,0
+206,Tamara Hospital & IVF Centre,166,65,0,43,0,58,0,0,0
+207,ChanRe Rheumatology and Immunology Center and Research,181,47,11,32,11,42,11,16,11
+208,"Manasa Hospital, Vijayanagar",137,47,0,32,0,42,0,16,0
+209,Cauvery Orthopaedic Centre,156,37,11,26,11,34,11,15,11
+210,"Nethradhama Superspeciality Eye Hospital, Rajajinagar",148,47,0,32,11,42,0,16,0
+211,Hosmat Hospital,230,65,11,43,11,58,11,20,11
+212,Altius Hospital,74,0,11,43,0,0,0,20,0
+213,Bangalore Diabetes Hospital,181,47,11,32,11,42,11,16,11
+214,Vathsalya Speciality Hospital,219,65,11,43,0,58,11,20,11
+215,Maruthi Hospital,181,47,11,32,11,42,11,16,11
+216,The Eye Surgical Centre,49,13,0,12,0,13,0,11,0
+217,Dr. Agrawal's Eye Hospital,36,0,0,12,0,13,0,11,0
+218,Ashok Hospital,230,65,11,43,11,58,11,20,11
+219,Dr. B. Venkatasubbarao Memorial Hospital,208,65,0,43,11,58,11,20,0
+220,Jupiter Hospital And Institute Of Vascular Surgery,186,65,0,43,0,58,0,20,0
+221,Radha Maternity and Surgical Hospital,166,65,0,43,0,58,0,0,0
+222,"Hitech Kidney Stone Hospital, Bengaluru Urban",90,0,0,32,0,42,0,16,0
+223,Sri Dhavantari Ayurveda Hoapital,186,65,0,43,0,58,0,20,0
+224,Vaidyam Hospital,230,65,11,43,11,58,11,20,11
+225,Suresh Hospital - Bangalore,78,0,0,0,0,58,0,20,0
+226,Lakshmi Maternity Home,88,28,0,21,0,26,0,13,0
+227,Manjunatha Maternity Home and Surgical Centre,75,28,0,21,0,26,0,0,0
+228,Samprathi Eye Hospital And Squint Centre,71,13,0,12,0,13,11,11,11
+229,Shankara Nethralaya Eye Hospital,23,0,0,12,0,0,0,11,0
+230,ChanRe Rheumatology and Immunology Center and Research,137,47,0,32,0,42,0,16,0
+231,Malleswaram Eye Day Care Hospital - Bengalore,49,13,0,12,0,13,0,11,0
+232,Mahaveer Eye Hospital Private Limited,34,0,11,12,0,0,0,11,0
+233,Bilva Hospital,197,65,0,43,0,58,0,20,11
+234,"Anugraha Hospital, Vijayanagar",121,47,0,32,0,42,0,0,0
+235,Amar Hospital,143,65,0,0,0,58,0,20,0
+236,"Supriya Hospital, Bengaluru Urban",219,65,11,43,11,58,11,20,0
+237,Sidvin Hospital Pvt Ltd,186,65,0,43,0,58,0,20,0
+238,Place Guttahalli Maternity Home,78,28,0,0,0,26,0,13,11
+239,Namratha Nursing And Maternity Home,82,0,0,21,0,26,11,13,11
+240,Spine Care And Ortho Care Hospital,181,47,11,32,11,42,11,16,11
+241,Tanmay Hospital,230,65,11,43,11,58,11,20,11
+242,Vijayanagar Hospital,230,65,11,43,11,58,11,20,11
+243,"Punarjyoti Eye Hospital, Bengaluru Urban",36,0,0,12,0,13,0,11,0
+244,Sreeniwasa Hospital,208,65,0,43,11,58,11,20,0
+245,Magadi Road Maternity Home,54,28,0,0,0,26,0,0,0
+246,Pristine Hospital,186,65,0,43,0,58,0,20,0
+247,"Punya Hospital, Bengaluru Urban",230,65,11,43,11,58,11,20,11
+248,Sri Ranga Arogyadhama,230,65,11,43,11,58,11,20,11
+249,Rotary Eye Hospital (A Unit Of Bangalore North Rotary Trust),186,65,0,43,0,58,0,20,0
+250,Gurukripa Hospital and Health Care Centre,186,65,0,43,0,58,0,20,0
+251,"Madhu Hospital, Bengaluru Urban",143,65,0,0,0,58,0,20,0
+252,Padmashree Diagnostics,181,47,11,32,11,42,11,16,11
+253,K.C. General Hospital,186,65,0,43,0,58,0,20,0
+254,Yashas Neurocare,137,47,0,32,0,42,0,16,0
+255,Focus Diagnostic Center,181,47,11,32,11,42,11,16,11
+256,Kamadhenu Hospital,197,65,11,43,0,58,0,20,0
+257,"Goverment Hospital, Hosahalli",219,65,11,43,11,58,11,20,0
+258,Sriprasad Ayurveda,36,0,0,12,0,13,0,11,0
+259,Vidya Eye Hospital,80,0,11,12,11,13,11,11,11
+260,G.R. Hospital,230,65,11,43,11,58,11,20,11
+261,Sneha Horizon Hospital,230,65,11,43,11,58,11,20,11
+262,Kangroo Hospital,170,47,0,32,11,42,11,16,11
+263,Abhinav Hospital,230,65,11,43,11,58,11,20,11
+264,Suhusannidhi Hospital,219,65,0,43,11,58,11,20,11
+265,Sai Ortho and Dental Centre,181,47,11,32,11,42,11,16,11
+266,Ammashrees Hospital,186,65,0,43,0,58,0,20,0
+267,Bengaluru Child Neurology and Rehabilitaion Centre,181,47,11,32,11,42,11,16,11
+268,Dr. Nothesh Child Specialist,38,13,0,12,0,13,0,0,0
+269,Manavarthapet Pregnancy Hospital,132,28,11,21,11,26,11,13,11
+270,ESI Hospital,197,65,0,43,0,58,0,20,11
+271,Nayanalaya Super Speciality Eye Care Centre,93,13,11,12,11,13,11,11,11
+272,Srinidhi Health Centre,110,28,11,21,11,26,0,13,0
+273,Orthopedic & Eye Care Center,181,47,11,32,11,42,11,16,11
+274,ESI Hospital,186,65,0,43,0,58,0,20,0
+275,Ramani Orthopaedic Hospital,219,65,11,43,0,58,11,20,11
+276,Atharva Ayurdhama Ayurvedic Hospital,139,65,0,43,0,0,11,20,0
+277,RICH CARE HOMEOPATHY,93,13,11,12,11,13,11,11,11
+278,Poornayu Ayurveda Hospital,170,47,0,32,11,42,11,16,11
+279,Appllo Diagnostic,181,47,11,32,11,42,11,16,11
+280,Supra Diagnostics Spine Care And Ortho Care Hospital,181,47,11,32,11,42,11,16,11
+281,K.C.General Hospital,186,65,0,43,0,58,0,20,0
+282,ESIC Model Hospital,186,65,0,43,0,58,0,20,0
+283,Government Hospital,230,65,11,43,11,58,11,20,11
+284,Esi Hospital Bangalore,230,65,11,43,11,58,11,20,11
+285,Government Hospital,208,65,11,43,11,58,0,20,0
+286,Janani Clinics,132,28,11,21,11,26,11,13,11
+287,PMC Hospital,186,65,0,43,0,58,0,20,0
+288,New Varalakshmi Hospital,208,65,11,43,0,58,11,20,0
+289,Apollo Cradle Children's Hospital,166,65,0,43,0,58,0,0,0
+290,Netradhama,137,47,0,32,0,42,0,16,0
+291,Hiremath Hospital,230,65,11,43,11,58,11,20,11
+292,Jindal Charitable Hospital,219,65,11,43,0,58,11,20,11
